@@ -1,0 +1,22 @@
+/* FOXPIPO v0.17.3.3 — site footer. Colours only from css/theme.css (dark). js/ui/footer.js builds the markup into <footer id="footer"> */
+footer#footer.ft{display:block;text-align:start;direction:inherit;padding:0;margin:22px 0 0;font-size:13px;color:var(--mu)}
+.ft-in{position:relative;border:1px solid color-mix(in srgb,#fff 12%,var(--line));border-radius:16px 16px 0 0;background:linear-gradient(170deg,color-mix(in srgb,#fff 6%,var(--card)),var(--card) 70%);padding:18px 16px calc(12px + env(safe-area-inset-bottom,0px));overflow:hidden;box-shadow:0 -8px 28px -16px rgba(0,0,0,.7)}
+.ft-in::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,var(--pri),var(--comp))}
+.ft-top{display:grid;grid-template-columns:1fr;gap:16px}
+.ft-brand p{margin:6px 0 0;line-height:1.9;color:var(--mu)}
+.ft-logo{font:800 20px/1 "Exo 2",system-ui,sans-serif;letter-spacing:.04em;color:var(--tx);direction:ltr;display:inline-block}
+.ft-logo span{color:var(--comp);margin-inline-start:2px}
+.ft h3{margin:0 0 8px;font-size:12px;font-weight:700;color:var(--tx);opacity:.9}
+.ft-nav{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.ft-nav h3{flex:0 0 100%}
+.ft-nav button{background:none;border:0;padding:5px 0;font:inherit;font-size:13px;color:var(--mu);cursor:pointer;min-height:32px}
+.ft-nav button:hover{color:var(--tx)}
+.ft-ic{display:flex;flex-wrap:wrap;gap:10px}
+.ft-ic a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--in);color:var(--tx);transition:border-color .18s,color .18s,transform .18s,box-shadow .18s}
+@media(hover:hover){.ft-ic a:hover{color:#fff;border-color:var(--pri);transform:translateY(-2px);box-shadow:0 8px 18px -8px rgba(47,140,255,.6),0 0 0 1px rgba(255,90,110,.2)}}
+.ft a:focus-visible,.ft button:focus-visible{outline:2px solid var(--pri);outline-offset:2px;border-radius:8px}
+.ft-risk{margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:11.5px;line-height:1.9;color:var(--mu)}
+.ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;margin-top:10px;font-size:11.5px}
+.ft-dev{opacity:.85}
+@media(min-width:640px){.ft-top{grid-template-columns:1.3fr 1fr 1fr;align-items:start}.ft-in{padding:22px 22px 14px}}
+@media(prefers-reduced-motion:reduce){.ft-ic a{transition:none}}
